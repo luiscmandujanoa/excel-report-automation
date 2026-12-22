@@ -1,0 +1,10 @@
+Sale ID,Reason
+S-10052,Store is missing
+S-10067,Store is missing
+S-10474,Total is not quantity x unit price
+S-10537,Total is not quantity x unit price
+S-10767,Date is outside the month of the file
+S-10776,Product is not in config/names.xlsx
+S-10813,"Quantity, unit price or total is missing"
+S-10986,"Quantity, unit price or total is missing"
+S-11109,Same sale ID with different data

@@ -1,0 +1,1297 @@
+Sale ID,Date,Store,Product,Category,Quantity,Unit price,Total
+S-10001,2026-01-01,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10002,2026-01-01,Airport,Cotton Sheets,Bedding,6,59.9,359.4
+S-10003,2026-01-01,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10004,2026-01-01,Downtown,Coffee Maker,Kitchen,4,74.5,298.0
+S-10005,2026-01-01,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10006,2026-01-02,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10007,2026-01-02,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10008,2026-01-02,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10009,2026-01-03,Airport,Coffee Maker,Kitchen,2,74.5,149.0
+S-10010,2026-01-03,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10011,2026-01-03,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10012,2026-01-03,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-10013,2026-01-04,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10014,2026-01-04,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10015,2026-01-04,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10016,2026-01-04,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10017,2026-01-04,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10018,2026-01-04,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10019,2026-01-04,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10020,2026-01-05,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10021,2026-01-05,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10022,2026-01-05,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10023,2026-01-05,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10024,2026-01-07,Lakeside,Down Pillow,Bedding,4,34.9,139.6
+S-10025,2026-01-07,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10026,2026-01-07,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10027,2026-01-08,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-10028,2026-01-08,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10029,2026-01-08,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10030,2026-01-08,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10031,2026-01-09,Downtown,Cookware Set,Kitchen,3,129.9,389.7
+S-10032,2026-01-09,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10033,2026-01-09,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10034,2026-01-09,Riverside,Table Lamp,Decor,3,45.9,137.7
+S-10035,2026-01-09,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10036,2026-01-10,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10037,2026-01-10,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10038,2026-01-10,Airport,Wall Mirror,Decor,2,89.0,178.0
+S-10039,2026-01-10,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10040,2026-01-10,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10041,2026-01-10,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10042,2026-01-11,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-10043,2026-01-11,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10044,2026-01-11,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10045,2026-01-12,Airport,Bookshelf,Furniture,1,179.5,179.5
+S-10046,2026-01-12,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10047,2026-01-12,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10048,2026-01-12,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10049,2026-01-12,Airport,Wool Rug,Decor,2,149.0,298.0
+S-10050,2026-01-13,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10051,2026-01-13,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10053,2026-01-13,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-10054,2026-01-13,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10055,2026-01-13,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10056,2026-01-14,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10057,2026-01-14,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10058,2026-01-14,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10059,2026-01-14,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10060,2026-01-14,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10061,2026-01-14,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10062,2026-01-14,Lakeside,Bookshelf,Furniture,2,179.5,359.0
+S-10063,2026-01-15,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10064,2026-01-15,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10065,2026-01-15,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10066,2026-01-15,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10068,2026-01-15,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10069,2026-01-15,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10070,2026-01-16,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10071,2026-01-16,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10072,2026-01-16,Airport,Down Pillow,Bedding,3,34.9,104.7
+S-10073,2026-01-16,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10074,2026-01-16,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10075,2026-01-16,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10076,2026-01-16,Lakeside,Wool Rug,Decor,6,149.0,894.0
+S-10077,2026-01-16,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10078,2026-01-16,Lakeside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10079,2026-01-16,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10080,2026-01-16,Lakeside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10081,2026-01-16,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10082,2026-01-17,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10083,2026-01-17,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-10084,2026-01-17,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10085,2026-01-17,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10086,2026-01-17,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10087,2026-01-17,Lakeside,Wall Mirror,Decor,1,89.0,89.0
+S-10088,2026-01-17,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10089,2026-01-17,Airport,Wool Rug,Decor,2,149.0,298.0
+S-10090,2026-01-17,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10091,2026-01-17,Lakeside,Cookware Set,Kitchen,3,129.9,389.7
+S-10092,2026-01-17,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10093,2026-01-18,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10094,2026-01-18,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-10095,2026-01-18,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10096,2026-01-18,Riverside,Bookshelf,Furniture,3,179.5,538.5
+S-10097,2026-01-18,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10098,2026-01-18,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10099,2026-01-18,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10100,2026-01-18,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10101,2026-01-18,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-10102,2026-01-19,Lakeside,Bookshelf,Furniture,2,179.5,359.0
+S-10103,2026-01-19,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10104,2026-01-19,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10105,2026-01-19,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-10106,2026-01-19,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10107,2026-01-19,Airport,Cotton Sheets,Bedding,6,59.9,359.4
+S-10108,2026-01-20,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10109,2026-01-20,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10110,2026-01-20,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10111,2026-01-20,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10112,2026-01-20,Lakeside,Table Lamp,Decor,4,45.9,183.6
+S-10113,2026-01-20,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10114,2026-01-21,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10115,2026-01-21,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10116,2026-01-21,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10117,2026-01-21,Lakeside,Coffee Maker,Kitchen,3,74.5,223.5
+S-10118,2026-01-21,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10119,2026-01-21,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10120,2026-01-22,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10121,2026-01-22,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10122,2026-01-22,Riverside,Cotton Sheets,Bedding,6,59.9,359.4
+S-10123,2026-01-22,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10124,2026-01-22,Riverside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10125,2026-01-22,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10126,2026-01-23,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10127,2026-01-23,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10128,2026-01-23,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10129,2026-01-23,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-10130,2026-01-23,Downtown,Coffee Maker,Kitchen,3,74.5,223.5
+S-10131,2026-01-23,Airport,Wall Mirror,Decor,3,89.0,267.0
+S-10132,2026-01-23,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10133,2026-01-23,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10134,2026-01-23,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10135,2026-01-24,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10136,2026-01-24,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10137,2026-01-24,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10138,2026-01-25,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10139,2026-01-25,Lakeside,Cookware Set,Kitchen,3,129.9,389.7
+S-10140,2026-01-25,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10141,2026-01-25,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-10142,2026-01-25,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10143,2026-01-25,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10144,2026-01-25,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10145,2026-01-26,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10146,2026-01-26,Airport,Bookshelf,Furniture,1,179.5,179.5
+S-10147,2026-01-26,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10148,2026-01-26,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10149,2026-01-26,Downtown,Wool Rug,Decor,2,149.0,298.0
+S-10150,2026-01-26,Downtown,Wall Mirror,Decor,6,89.0,534.0
+S-10151,2026-01-26,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10152,2026-01-26,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10153,2026-01-27,Riverside,Cotton Sheets,Bedding,6,59.9,359.4
+S-10154,2026-01-27,Airport,Cookware Set,Kitchen,3,129.9,389.7
+S-10155,2026-01-27,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10156,2026-01-27,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10157,2026-01-27,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10158,2026-01-27,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10159,2026-01-27,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10160,2026-01-28,Lakeside,Down Pillow,Bedding,3,34.9,104.7
+S-10161,2026-01-28,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10162,2026-01-28,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10163,2026-01-28,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10164,2026-01-28,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10165,2026-01-28,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10166,2026-01-29,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10167,2026-01-29,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10168,2026-01-29,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10169,2026-01-29,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10170,2026-01-29,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10171,2026-01-29,Airport,Cotton Sheets,Bedding,3,59.9,179.7
+S-10172,2026-01-29,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10173,2026-01-29,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10174,2026-01-29,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10175,2026-01-29,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10176,2026-01-29,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10177,2026-01-30,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10178,2026-01-30,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10179,2026-01-30,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10180,2026-01-30,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10181,2026-01-30,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10182,2026-01-30,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10183,2026-01-30,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10184,2026-01-31,Riverside,Wool Rug,Decor,2,149.0,298.0
+S-10185,2026-01-31,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10186,2026-01-31,Riverside,Wool Rug,Decor,6,149.0,894.0
+S-10187,2026-01-31,Lakeside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10188,2026-01-31,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10189,2026-02-01,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10190,2026-02-01,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10191,2026-02-01,Downtown,Cookware Set,Kitchen,3,129.9,389.7
+S-10192,2026-02-01,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10193,2026-02-01,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10194,2026-02-01,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-10195,2026-02-01,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10196,2026-02-01,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10197,2026-02-02,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10198,2026-02-02,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10199,2026-02-03,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10200,2026-02-03,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10201,2026-02-03,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10202,2026-02-03,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10203,2026-02-04,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10204,2026-02-04,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10205,2026-02-04,Airport,Cookware Set,Kitchen,3,129.9,389.7
+S-10206,2026-02-04,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10207,2026-02-04,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10208,2026-02-04,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10209,2026-02-04,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10210,2026-02-04,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10211,2026-02-05,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10212,2026-02-05,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10213,2026-02-05,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-10214,2026-02-05,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10215,2026-02-05,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10216,2026-02-05,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10217,2026-02-05,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-10218,2026-02-06,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-10219,2026-02-06,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10220,2026-02-06,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10221,2026-02-06,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10222,2026-02-06,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10223,2026-02-06,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-10224,2026-02-06,Riverside,Wool Rug,Decor,2,149.0,298.0
+S-10225,2026-02-06,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10226,2026-02-07,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10227,2026-02-07,Airport,Coffee Maker,Kitchen,3,74.5,223.5
+S-10228,2026-02-07,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10229,2026-02-07,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10230,2026-02-08,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10231,2026-02-08,Downtown,Down Pillow,Bedding,6,34.9,209.4
+S-10232,2026-02-08,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10233,2026-02-08,Airport,Bookshelf,Furniture,1,179.5,179.5
+S-10234,2026-02-08,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-10235,2026-02-08,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10236,2026-02-08,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10237,2026-02-09,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10238,2026-02-09,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10239,2026-02-09,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10240,2026-02-09,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10241,2026-02-09,Lakeside,Coffee Maker,Kitchen,3,74.5,223.5
+S-10242,2026-02-10,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10243,2026-02-10,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10244,2026-02-10,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10245,2026-02-10,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10246,2026-02-10,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10247,2026-02-10,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10248,2026-02-10,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10249,2026-02-10,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10250,2026-02-10,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10251,2026-02-10,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-10252,2026-02-11,Riverside,Cookware Set,Kitchen,4,129.9,519.6
+S-10253,2026-02-11,Airport,Table Lamp,Decor,6,45.9,275.4
+S-10254,2026-02-11,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10255,2026-02-11,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10256,2026-02-11,Downtown,Down Pillow,Bedding,4,34.9,139.6
+S-10257,2026-02-11,Downtown,Bookshelf,Furniture,6,179.5,1077.0
+S-10258,2026-02-11,Lakeside,Wall Mirror,Decor,1,89.0,89.0
+S-10259,2026-02-12,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10260,2026-02-12,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10261,2026-02-13,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10262,2026-02-13,Lakeside,Table Lamp,Decor,6,45.9,275.4
+S-10263,2026-02-13,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10264,2026-02-13,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10265,2026-02-13,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10266,2026-02-13,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-10267,2026-02-13,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10268,2026-02-13,Airport,Down Pillow,Bedding,3,34.9,104.7
+S-10269,2026-02-13,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10270,2026-02-14,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10271,2026-02-14,Downtown,Down Pillow,Bedding,4,34.9,139.6
+S-10272,2026-02-14,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10273,2026-02-14,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10274,2026-02-15,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10275,2026-02-15,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10276,2026-02-15,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10277,2026-02-15,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10278,2026-02-15,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10279,2026-02-15,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10280,2026-02-15,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10281,2026-02-15,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10282,2026-02-15,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10283,2026-02-16,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10284,2026-02-16,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10285,2026-02-16,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10286,2026-02-16,Lakeside,Down Pillow,Bedding,3,34.9,104.7
+S-10287,2026-02-16,Lakeside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10288,2026-02-16,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10289,2026-02-16,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10290,2026-02-17,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10291,2026-02-17,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10292,2026-02-17,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10293,2026-02-17,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10294,2026-02-18,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10295,2026-02-18,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10296,2026-02-18,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10297,2026-02-18,Downtown,Down Pillow,Bedding,6,34.9,209.4
+S-10298,2026-02-18,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10299,2026-02-18,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10300,2026-02-18,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10301,2026-02-19,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-10302,2026-02-19,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10303,2026-02-19,Airport,Wool Rug,Decor,2,149.0,298.0
+S-10304,2026-02-19,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10305,2026-02-19,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-10306,2026-02-19,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10307,2026-02-19,Downtown,Oak Dining Table,Furniture,-1,489.0,-489.0
+S-10308,2026-02-20,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10309,2026-02-20,Riverside,Bookshelf,Furniture,4,179.5,718.0
+S-10310,2026-02-20,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10311,2026-02-20,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10312,2026-02-20,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10313,2026-02-20,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10314,2026-02-20,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10315,2026-02-20,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10316,2026-02-20,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10317,2026-02-20,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10318,2026-02-21,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10319,2026-02-21,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10320,2026-02-21,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-10321,2026-02-21,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-10322,2026-02-21,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10323,2026-02-21,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10324,2026-02-22,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10325,2026-02-22,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10326,2026-02-22,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10327,2026-02-22,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10328,2026-02-22,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10329,2026-02-22,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10330,2026-02-22,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10331,2026-02-22,Lakeside,Cookware Set,Kitchen,6,129.9,779.4
+S-10332,2026-02-22,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10333,2026-02-22,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10334,2026-02-23,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10335,2026-02-23,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10336,2026-02-23,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10337,2026-02-23,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10338,2026-02-23,Airport,Cookware Set,Kitchen,4,129.9,519.6
+S-10339,2026-02-23,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10340,2026-02-23,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10341,2026-02-24,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10342,2026-02-24,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10343,2026-02-24,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10344,2026-02-24,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10345,2026-02-24,Lakeside,Wall Mirror,Decor,1,89.0,89.0
+S-10346,2026-02-24,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10347,2026-02-25,Downtown,Table Lamp,Decor,4,45.9,183.6
+S-10348,2026-02-25,Airport,Cotton Sheets,Bedding,4,59.9,239.6
+S-10349,2026-02-25,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10350,2026-02-26,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10351,2026-02-26,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10352,2026-02-26,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10353,2026-02-27,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10354,2026-02-27,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10355,2026-02-27,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10356,2026-02-27,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10357,2026-02-27,Riverside,Cotton Sheets,Bedding,6,59.9,359.4
+S-10358,2026-02-27,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10359,2026-02-28,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10360,2026-02-28,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10361,2026-02-28,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10362,2026-02-28,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-10363,2026-02-28,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10364,2026-02-28,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10365,2026-03-01,Downtown,Wool Rug,Decor,3,149.0,447.0
+S-10366,2026-03-01,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10367,2026-03-01,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10368,2026-03-01,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-10369,2026-03-01,Riverside,Cookware Set,Kitchen,3,129.9,389.7
+S-10370,2026-03-01,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10371,2026-03-01,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10372,2026-03-01,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10373,2026-03-01,Lakeside,Coffee Maker,Kitchen,6,74.5,447.0
+S-10374,2026-03-01,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10375,2026-03-01,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10376,2026-03-02,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10377,2026-03-02,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10378,2026-03-02,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10379,2026-03-02,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10380,2026-03-02,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10381,2026-03-02,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10382,2026-03-02,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10383,2026-03-02,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10384,2026-03-03,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10385,2026-03-03,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10386,2026-03-03,Airport,Wall Mirror,Decor,4,89.0,356.0
+S-10387,2026-03-03,Lakeside,Bookshelf,Furniture,3,179.5,538.5
+S-10388,2026-03-03,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10389,2026-03-03,Airport,Down Pillow,Bedding,4,34.9,139.6
+S-10390,2026-03-04,Airport,Coffee Maker,Kitchen,3,74.5,223.5
+S-10391,2026-03-04,Downtown,Wool Rug,Decor,4,149.0,596.0
+S-10392,2026-03-05,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10393,2026-03-05,Downtown,Down Pillow,Bedding,4,34.9,139.6
+S-10394,2026-03-05,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-10395,2026-03-05,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10396,2026-03-05,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10397,2026-03-05,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10398,2026-03-05,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10399,2026-03-06,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10400,2026-03-06,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10401,2026-03-06,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10402,2026-03-06,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10403,2026-03-06,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10404,2026-03-06,Riverside,Table Lamp,Decor,-1,45.9,-45.9
+S-10405,2026-03-06,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10406,2026-03-06,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10407,2026-03-06,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10408,2026-03-07,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10409,2026-03-07,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10410,2026-03-08,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10411,2026-03-08,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10412,2026-03-08,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10413,2026-03-08,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10414,2026-03-08,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10415,2026-03-08,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10416,2026-03-08,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10417,2026-03-08,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10418,2026-03-09,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-10419,2026-03-09,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10420,2026-03-09,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10421,2026-03-09,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10422,2026-03-09,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10423,2026-03-09,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10424,2026-03-09,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10425,2026-03-09,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10426,2026-03-09,Lakeside,Down Pillow,Bedding,4,34.9,139.6
+S-10427,2026-03-09,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10428,2026-03-10,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10429,2026-03-10,Riverside,Coffee Maker,Kitchen,3,74.5,223.5
+S-10430,2026-03-10,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10431,2026-03-10,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-10432,2026-03-10,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10433,2026-03-10,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10434,2026-03-10,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-10435,2026-03-10,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10436,2026-03-11,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10437,2026-03-11,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10438,2026-03-11,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10439,2026-03-11,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10440,2026-03-11,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10441,2026-03-11,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10442,2026-03-12,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10443,2026-03-12,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10444,2026-03-12,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10445,2026-03-13,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10446,2026-03-13,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10447,2026-03-13,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10448,2026-03-13,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10449,2026-03-13,Downtown,Cotton Sheets,Bedding,6,59.9,359.4
+S-10450,2026-03-13,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10451,2026-03-13,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10452,2026-03-13,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10453,2026-03-13,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10454,2026-03-13,Airport,Wall Mirror,Decor,6,89.0,534.0
+S-10455,2026-03-13,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10456,2026-03-14,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10457,2026-03-14,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10458,2026-03-14,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10459,2026-03-14,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10460,2026-03-14,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10461,2026-03-14,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10462,2026-03-14,Airport,Wall Mirror,Decor,2,89.0,178.0
+S-10463,2026-03-14,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10464,2026-03-14,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10465,2026-03-14,Lakeside,Bookshelf,Furniture,2,179.5,359.0
+S-10466,2026-03-15,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10467,2026-03-15,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10468,2026-03-15,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10469,2026-03-15,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10470,2026-03-15,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10471,2026-03-15,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10472,2026-03-15,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10473,2026-03-15,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10475,2026-03-15,Riverside,Wool Rug,Decor,3,149.0,447.0
+S-10476,2026-03-16,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10477,2026-03-16,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10478,2026-03-16,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10479,2026-03-16,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10480,2026-03-16,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10481,2026-03-16,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10482,2026-03-16,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10483,2026-03-16,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10484,2026-03-17,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10485,2026-03-17,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10486,2026-03-17,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10487,2026-03-17,Riverside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10488,2026-03-17,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10489,2026-03-17,Downtown,Cotton Sheets,Bedding,-1,59.9,-59.9
+S-10490,2026-03-17,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-10491,2026-03-18,Lakeside,Cookware Set,Kitchen,3,129.9,389.7
+S-10492,2026-03-18,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10493,2026-03-18,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10494,2026-03-18,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10495,2026-03-18,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10496,2026-03-19,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10497,2026-03-19,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10498,2026-03-19,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10499,2026-03-19,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10500,2026-03-19,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10501,2026-03-19,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10502,2026-03-19,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10503,2026-03-20,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10504,2026-03-20,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10505,2026-03-20,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10506,2026-03-20,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10507,2026-03-20,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10508,2026-03-20,Airport,Bookshelf,Furniture,2,179.5,359.0
+S-10509,2026-03-20,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10510,2026-03-20,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10511,2026-03-20,Airport,Bookshelf,Furniture,2,179.5,359.0
+S-10512,2026-03-20,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10513,2026-03-21,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10514,2026-03-21,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10515,2026-03-21,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10516,2026-03-21,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10517,2026-03-21,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10518,2026-03-22,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10519,2026-03-22,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10520,2026-03-22,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10521,2026-03-22,Downtown,Wool Rug,Decor,2,149.0,298.0
+S-10522,2026-03-22,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-10523,2026-03-22,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10524,2026-03-23,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10525,2026-03-23,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10526,2026-03-23,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-10527,2026-03-23,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10528,2026-03-24,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10529,2026-03-24,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10530,2026-03-24,Airport,Wall Mirror,Decor,3,89.0,267.0
+S-10531,2026-03-24,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10532,2026-03-24,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10533,2026-03-24,Airport,Bookshelf,Furniture,1,179.5,179.5
+S-10534,2026-03-25,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10535,2026-03-25,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10536,2026-03-25,Downtown,Wool Rug,Decor,4,149.0,596.0
+S-10538,2026-03-25,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10539,2026-03-26,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-10540,2026-03-26,Lakeside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10541,2026-03-26,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10542,2026-03-26,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10543,2026-03-26,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10544,2026-03-26,Lakeside,Down Pillow,Bedding,4,34.9,139.6
+S-10545,2026-03-26,Airport,Bookshelf,Furniture,3,179.5,538.5
+S-10546,2026-03-26,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10547,2026-03-27,Airport,Down Pillow,Bedding,3,34.9,104.7
+S-10548,2026-03-27,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10549,2026-03-27,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10550,2026-03-27,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10551,2026-03-27,Lakeside,Cookware Set,Kitchen,4,129.9,519.6
+S-10552,2026-03-27,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10553,2026-03-28,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10554,2026-03-28,Riverside,Wool Rug,Decor,4,149.0,596.0
+S-10555,2026-03-28,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10556,2026-03-28,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10557,2026-03-28,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10558,2026-03-28,Airport,Cookware Set,Kitchen,2,129.9,259.8
+S-10559,2026-03-28,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10560,2026-03-28,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10561,2026-03-29,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-10562,2026-03-29,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10563,2026-03-29,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-10564,2026-03-29,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-10565,2026-03-29,Lakeside,Wool Rug,Decor,4,149.0,596.0
+S-10566,2026-03-29,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10567,2026-03-30,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10568,2026-03-30,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10569,2026-03-30,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10570,2026-03-30,Airport,Cotton Sheets,Bedding,6,59.9,359.4
+S-10571,2026-03-30,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10572,2026-03-30,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10573,2026-03-30,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10574,2026-03-31,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10575,2026-03-31,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-10576,2026-03-31,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10577,2026-03-31,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10578,2026-03-31,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10579,2026-04-01,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10580,2026-04-01,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10581,2026-04-01,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10582,2026-04-01,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10583,2026-04-02,Downtown,Coffee Maker,Kitchen,-1,74.5,-74.5
+S-10584,2026-04-02,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10585,2026-04-02,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10586,2026-04-02,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10587,2026-04-02,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10588,2026-04-02,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10589,2026-04-02,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-10590,2026-04-02,Downtown,Wool Rug,Decor,-1,149.0,-149.0
+S-10591,2026-04-03,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10592,2026-04-03,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10593,2026-04-03,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10594,2026-04-03,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10595,2026-04-03,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10596,2026-04-03,Lakeside,Table Lamp,Decor,-1,45.9,-45.9
+S-10597,2026-04-03,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10598,2026-04-03,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10599,2026-04-04,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-10600,2026-04-04,Lakeside,Bookshelf,Furniture,2,179.5,359.0
+S-10601,2026-04-04,Airport,Cotton Sheets,Bedding,3,59.9,179.7
+S-10602,2026-04-04,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10603,2026-04-04,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10604,2026-04-04,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10605,2026-04-04,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10606,2026-04-04,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10607,2026-04-04,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10608,2026-04-04,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10609,2026-04-04,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10610,2026-04-04,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10611,2026-04-04,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10612,2026-04-04,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10613,2026-04-04,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10614,2026-04-04,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10615,2026-04-04,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10616,2026-04-04,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10617,2026-04-04,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10618,2026-04-05,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10619,2026-04-05,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10620,2026-04-05,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10621,2026-04-05,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10622,2026-04-05,Riverside,Bookshelf,Furniture,4,179.5,718.0
+S-10623,2026-04-05,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-10624,2026-04-05,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-10625,2026-04-05,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10626,2026-04-05,Airport,Wool Rug,Decor,4,149.0,596.0
+S-10627,2026-04-05,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10628,2026-04-06,Riverside,Wool Rug,Decor,4,149.0,596.0
+S-10629,2026-04-06,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10630,2026-04-06,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10631,2026-04-06,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10632,2026-04-06,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10633,2026-04-06,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10634,2026-04-06,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10635,2026-04-06,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10636,2026-04-06,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10637,2026-04-07,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10638,2026-04-07,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10639,2026-04-07,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10640,2026-04-07,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10641,2026-04-07,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10642,2026-04-07,Lakeside,Wall Mirror,Decor,1,89.0,89.0
+S-10643,2026-04-07,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10644,2026-04-07,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10645,2026-04-08,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10646,2026-04-08,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10647,2026-04-08,Downtown,Cookware Set,Kitchen,-1,129.9,-129.9
+S-10648,2026-04-08,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10649,2026-04-08,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10650,2026-04-08,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10651,2026-04-09,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10652,2026-04-09,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10653,2026-04-09,Riverside,Wool Rug,Decor,6,149.0,894.0
+S-10654,2026-04-09,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10655,2026-04-09,Downtown,Coffee Maker,Kitchen,3,74.5,223.5
+S-10656,2026-04-09,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10657,2026-04-09,Riverside,Wool Rug,Decor,3,149.0,447.0
+S-10658,2026-04-10,Lakeside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10659,2026-04-10,Lakeside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10660,2026-04-10,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10661,2026-04-10,Riverside,Table Lamp,Decor,3,45.9,137.7
+S-10662,2026-04-10,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10663,2026-04-11,Airport,Wool Rug,Decor,1,149.0,149.0
+S-10664,2026-04-11,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10665,2026-04-11,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10666,2026-04-11,Downtown,Bookshelf,Furniture,4,179.5,718.0
+S-10667,2026-04-11,Downtown,Cookware Set,Kitchen,3,129.9,389.7
+S-10668,2026-04-11,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10669,2026-04-11,Airport,Cookware Set,Kitchen,3,129.9,389.7
+S-10670,2026-04-11,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10671,2026-04-11,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10672,2026-04-11,Airport,Wall Mirror,Decor,3,89.0,267.0
+S-10673,2026-04-11,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10674,2026-04-12,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10675,2026-04-12,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10676,2026-04-12,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10677,2026-04-12,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10678,2026-04-12,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10679,2026-04-13,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10680,2026-04-13,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10681,2026-04-13,Downtown,Wool Rug,Decor,2,149.0,298.0
+S-10682,2026-04-13,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10683,2026-04-13,Riverside,Cookware Set,Kitchen,3,129.9,389.7
+S-10684,2026-04-13,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10685,2026-04-13,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10686,2026-04-13,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10687,2026-04-14,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-10688,2026-04-14,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10689,2026-04-14,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10690,2026-04-14,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10691,2026-04-14,Riverside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10692,2026-04-14,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10693,2026-04-14,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10694,2026-04-15,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10695,2026-04-15,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10696,2026-04-15,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10697,2026-04-15,Downtown,Wool Rug,Decor,2,149.0,298.0
+S-10698,2026-04-16,Airport,Cotton Sheets,Bedding,4,59.9,239.6
+S-10699,2026-04-16,Lakeside,Table Lamp,Decor,4,45.9,183.6
+S-10700,2026-04-16,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10701,2026-04-16,Lakeside,Wall Mirror,Decor,6,89.0,534.0
+S-10702,2026-04-16,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10703,2026-04-17,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10704,2026-04-17,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10705,2026-04-17,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10706,2026-04-18,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10707,2026-04-18,Riverside,Table Lamp,Decor,6,45.9,275.4
+S-10708,2026-04-18,Riverside,Coffee Maker,Kitchen,3,74.5,223.5
+S-10709,2026-04-18,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10710,2026-04-18,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10711,2026-04-18,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10712,2026-04-18,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10713,2026-04-18,Riverside,Table Lamp,Decor,3,45.9,137.7
+S-10714,2026-04-18,Downtown,Bookshelf,Furniture,4,179.5,718.0
+S-10715,2026-04-19,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10716,2026-04-19,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-10717,2026-04-19,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10718,2026-04-19,Airport,Coffee Maker,Kitchen,-1,74.5,-74.5
+S-10719,2026-04-19,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10720,2026-04-19,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10721,2026-04-19,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10722,2026-04-20,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10723,2026-04-20,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10724,2026-04-20,Riverside,Wool Rug,Decor,2,149.0,298.0
+S-10725,2026-04-21,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-10726,2026-04-21,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10727,2026-04-21,Downtown,Wool Rug,Decor,2,149.0,298.0
+S-10728,2026-04-21,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10729,2026-04-21,Downtown,Bookshelf,Furniture,3,179.5,538.5
+S-10730,2026-04-21,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10731,2026-04-21,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10732,2026-04-21,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10733,2026-04-21,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10734,2026-04-22,Downtown,Down Pillow,Bedding,-1,34.9,-34.9
+S-10735,2026-04-22,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10736,2026-04-22,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10737,2026-04-22,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10738,2026-04-23,Lakeside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10739,2026-04-23,Lakeside,Wall Mirror,Decor,3,89.0,267.0
+S-10740,2026-04-23,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10741,2026-04-23,Downtown,Down Pillow,Bedding,4,34.9,139.6
+S-10742,2026-04-23,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10743,2026-04-23,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10744,2026-04-23,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10745,2026-04-23,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-10746,2026-04-23,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10747,2026-04-23,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10748,2026-04-24,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10749,2026-04-24,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10750,2026-04-24,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10751,2026-04-24,Downtown,Wool Rug,Decor,4,149.0,596.0
+S-10752,2026-04-24,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10753,2026-04-24,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10754,2026-04-25,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10755,2026-04-25,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10756,2026-04-25,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10757,2026-04-25,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10758,2026-04-25,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10759,2026-04-25,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10760,2026-04-25,Riverside,Bookshelf,Furniture,3,179.5,538.5
+S-10761,2026-04-25,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10762,2026-04-25,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10763,2026-04-25,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10764,2026-04-26,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10765,2026-04-26,Riverside,Cookware Set,Kitchen,-1,129.9,-129.9
+S-10766,2026-04-26,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10768,2026-04-26,Airport,Cookware Set,Kitchen,-1,129.9,-129.9
+S-10769,2026-04-26,Downtown,Bookshelf,Furniture,4,179.5,718.0
+S-10770,2026-04-26,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10771,2026-04-26,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-10772,2026-04-27,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10773,2026-04-27,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10774,2026-04-27,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10775,2026-04-27,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-10777,2026-04-28,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10778,2026-04-28,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10779,2026-04-28,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10780,2026-04-28,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10781,2026-04-28,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10782,2026-04-28,Downtown,Table Lamp,Decor,4,45.9,183.6
+S-10783,2026-04-28,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10784,2026-04-28,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10785,2026-04-28,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10786,2026-04-28,Downtown,Table Lamp,Decor,6,45.9,275.4
+S-10787,2026-04-29,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10788,2026-04-29,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10789,2026-04-29,Riverside,Cookware Set,Kitchen,6,129.9,779.4
+S-10790,2026-04-29,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10791,2026-04-29,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10792,2026-04-29,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10793,2026-04-29,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10794,2026-04-29,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10795,2026-04-29,Lakeside,Wall Mirror,Decor,1,89.0,89.0
+S-10796,2026-04-29,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10797,2026-04-29,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10798,2026-04-30,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10799,2026-04-30,Riverside,Bookshelf,Furniture,4,179.5,718.0
+S-10800,2026-04-30,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10801,2026-04-30,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10802,2026-04-30,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10803,2026-04-30,Lakeside,Cotton Sheets,Bedding,3,59.9,179.7
+S-10804,2026-05-01,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-10805,2026-05-01,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10806,2026-05-01,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10807,2026-05-01,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10808,2026-05-01,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10809,2026-05-01,Lakeside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10810,2026-05-02,Airport,Table Lamp,Decor,1,45.9,45.9
+S-10811,2026-05-02,Riverside,Table Lamp,Decor,3,45.9,137.7
+S-10812,2026-05-02,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10814,2026-05-02,Downtown,Cookware Set,Kitchen,3,129.9,389.7
+S-10815,2026-05-03,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10816,2026-05-03,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10817,2026-05-03,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10818,2026-05-03,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10819,2026-05-03,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-10820,2026-05-03,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10821,2026-05-03,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10822,2026-05-03,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10823,2026-05-03,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10824,2026-05-04,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10825,2026-05-04,Airport,Down Pillow,Bedding,3,34.9,104.7
+S-10826,2026-05-04,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10827,2026-05-04,Lakeside,Coffee Maker,Kitchen,4,74.5,298.0
+S-10828,2026-05-04,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10829,2026-05-05,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10830,2026-05-05,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10831,2026-05-05,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10832,2026-05-05,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10833,2026-05-05,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10834,2026-05-05,Riverside,Cookware Set,Kitchen,3,129.9,389.7
+S-10835,2026-05-05,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10836,2026-05-05,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10837,2026-05-05,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10838,2026-05-05,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10839,2026-05-05,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-10840,2026-05-06,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-10841,2026-05-06,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10842,2026-05-06,Airport,Table Lamp,Decor,2,45.9,91.8
+S-10843,2026-05-06,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-10844,2026-05-06,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10845,2026-05-06,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10846,2026-05-06,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10847,2026-05-06,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10848,2026-05-06,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10849,2026-05-06,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10850,2026-05-07,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10851,2026-05-07,Airport,Table Lamp,Decor,2,45.9,91.8
+S-10852,2026-05-07,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10853,2026-05-07,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10854,2026-05-07,Airport,Bookshelf,Furniture,6,179.5,1077.0
+S-10855,2026-05-07,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10856,2026-05-07,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10857,2026-05-07,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10858,2026-05-08,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10859,2026-05-08,Airport,Down Pillow,Bedding,3,34.9,104.7
+S-10860,2026-05-08,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-10861,2026-05-08,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10862,2026-05-08,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10863,2026-05-08,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10864,2026-05-08,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10865,2026-05-08,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10866,2026-05-08,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10867,2026-05-08,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10868,2026-05-09,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10869,2026-05-09,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10870,2026-05-09,Lakeside,Wool Rug,Decor,4,149.0,596.0
+S-10871,2026-05-09,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10872,2026-05-09,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10873,2026-05-09,Airport,Wall Mirror,Decor,2,89.0,178.0
+S-10874,2026-05-09,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10875,2026-05-09,Downtown,Coffee Maker,Kitchen,6,74.5,447.0
+S-10876,2026-05-09,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10877,2026-05-10,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10878,2026-05-10,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10879,2026-05-10,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10880,2026-05-10,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10881,2026-05-10,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10882,2026-05-10,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10883,2026-05-10,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-10884,2026-05-10,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10885,2026-05-10,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-10886,2026-05-11,Downtown,Cotton Sheets,Bedding,6,59.9,359.4
+S-10887,2026-05-11,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-10888,2026-05-11,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10889,2026-05-11,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10890,2026-05-11,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-10891,2026-05-11,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10892,2026-05-11,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-10893,2026-05-11,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10894,2026-05-11,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10895,2026-05-11,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10896,2026-05-12,Riverside,Coffee Maker,Kitchen,6,74.5,447.0
+S-10897,2026-05-12,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-10898,2026-05-12,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10899,2026-05-12,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10900,2026-05-12,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10901,2026-05-12,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10902,2026-05-12,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-10903,2026-05-12,Riverside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10904,2026-05-13,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-10905,2026-05-13,Lakeside,Wall Mirror,Decor,4,89.0,356.0
+S-10906,2026-05-13,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10907,2026-05-13,Airport,Bookshelf,Furniture,2,179.5,359.0
+S-10908,2026-05-14,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10909,2026-05-14,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10910,2026-05-14,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10911,2026-05-14,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10912,2026-05-14,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10913,2026-05-14,Airport,Wool Rug,Decor,1,149.0,149.0
+S-10914,2026-05-14,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10915,2026-05-15,Riverside,Wool Rug,Decor,4,149.0,596.0
+S-10916,2026-05-15,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10917,2026-05-15,Riverside,Down Pillow,Bedding,4,34.9,139.6
+S-10918,2026-05-15,Riverside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10919,2026-05-15,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-10920,2026-05-15,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-10921,2026-05-15,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-10922,2026-05-16,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-10923,2026-05-16,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10924,2026-05-16,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10925,2026-05-16,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10926,2026-05-16,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10927,2026-05-16,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10928,2026-05-16,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10929,2026-05-17,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10930,2026-05-17,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10931,2026-05-17,Downtown,Coffee Maker,Kitchen,4,74.5,298.0
+S-10932,2026-05-17,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10933,2026-05-17,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-10934,2026-05-17,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-10935,2026-05-17,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-10936,2026-05-17,Downtown,Bookshelf,Furniture,4,179.5,718.0
+S-10937,2026-05-18,Riverside,Coffee Maker,Kitchen,6,74.5,447.0
+S-10938,2026-05-18,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10939,2026-05-18,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10940,2026-05-18,Airport,Table Lamp,Decor,2,45.9,91.8
+S-10941,2026-05-18,Airport,Down Pillow,Bedding,4,34.9,139.6
+S-10942,2026-05-18,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10943,2026-05-18,Lakeside,Oak Dining Table,Furniture,1,489.0,489.0
+S-10944,2026-05-18,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-10945,2026-05-18,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-10946,2026-05-18,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10947,2026-05-18,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-10948,2026-05-18,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-10949,2026-05-18,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-10950,2026-05-18,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10951,2026-05-18,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-10952,2026-05-19,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-10953,2026-05-19,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10954,2026-05-19,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-10955,2026-05-19,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10956,2026-05-19,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10957,2026-05-19,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-10958,2026-05-19,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-10959,2026-05-19,Airport,Wall Mirror,Decor,2,89.0,178.0
+S-10960,2026-05-20,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-10961,2026-05-20,Airport,Cotton Sheets,Bedding,6,59.9,359.4
+S-10962,2026-05-20,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-10963,2026-05-20,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-10964,2026-05-20,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-10965,2026-05-20,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10966,2026-05-20,Lakeside,Cookware Set,Kitchen,1,129.9,129.9
+S-10967,2026-05-20,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10968,2026-05-20,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-10969,2026-05-21,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-10970,2026-05-21,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-10971,2026-05-21,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-10972,2026-05-21,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10973,2026-05-21,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-10974,2026-05-22,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-10975,2026-05-22,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-10976,2026-05-22,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-10977,2026-05-22,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10978,2026-05-22,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10979,2026-05-22,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-10980,2026-05-22,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10981,2026-05-22,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10982,2026-05-22,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10983,2026-05-22,Riverside,Cookware Set,Kitchen,4,129.9,519.6
+S-10984,2026-05-22,Lakeside,Table Lamp,Decor,4,45.9,183.6
+S-10985,2026-05-22,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-10987,2026-05-23,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-10988,2026-05-23,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-10989,2026-05-23,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-10990,2026-05-23,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-10991,2026-05-23,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-10992,2026-05-23,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-10993,2026-05-23,Riverside,Cookware Set,Kitchen,6,129.9,779.4
+S-10994,2026-05-24,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10995,2026-05-24,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-10996,2026-05-24,Lakeside,Cookware Set,Kitchen,6,129.9,779.4
+S-10997,2026-05-24,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-10998,2026-05-25,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-10999,2026-05-25,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-11000,2026-05-25,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11001,2026-05-25,Airport,Table Lamp,Decor,1,45.9,45.9
+S-11002,2026-05-25,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-11003,2026-05-25,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11004,2026-05-25,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-11005,2026-05-25,Downtown,Wall Mirror,Decor,6,89.0,534.0
+S-11006,2026-05-26,Riverside,Cookware Set,Kitchen,2,129.9,259.8
+S-11007,2026-05-26,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11008,2026-05-26,Downtown,Coffee Maker,Kitchen,6,74.5,447.0
+S-11009,2026-05-26,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-11010,2026-05-26,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-11011,2026-05-26,Downtown,Coffee Maker,Kitchen,6,74.5,447.0
+S-11012,2026-05-27,Airport,Table Lamp,Decor,3,45.9,137.7
+S-11013,2026-05-27,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-11014,2026-05-27,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11015,2026-05-27,Riverside,Cookware Set,Kitchen,-1,129.9,-129.9
+S-11016,2026-05-27,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11017,2026-05-27,Downtown,Wool Rug,Decor,3,149.0,447.0
+S-11018,2026-05-27,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11019,2026-05-27,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-11020,2026-05-27,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11021,2026-05-27,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-11022,2026-05-27,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11023,2026-05-27,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11024,2026-05-27,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11025,2026-05-28,Riverside,Oak Dining Table,Furniture,1,489.0,489.0
+S-11026,2026-05-28,Riverside,Cookware Set,Kitchen,4,129.9,519.6
+S-11027,2026-05-28,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11028,2026-05-28,Downtown,Cookware Set,Kitchen,6,129.9,779.4
+S-11029,2026-05-28,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-11030,2026-05-28,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11031,2026-05-28,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11032,2026-05-28,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11033,2026-05-28,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11034,2026-05-28,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11035,2026-05-28,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-11036,2026-05-28,Airport,Coffee Maker,Kitchen,4,74.5,298.0
+S-11037,2026-05-28,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-11038,2026-05-28,Lakeside,Bookshelf,Furniture,2,179.5,359.0
+S-11039,2026-05-29,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11040,2026-05-29,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-11041,2026-05-29,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-11042,2026-05-29,Lakeside,Oak Dining Table,Furniture,-1,489.0,-489.0
+S-11043,2026-05-29,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11044,2026-05-29,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-11045,2026-05-29,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-11046,2026-05-30,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-11047,2026-05-30,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-11048,2026-05-30,Riverside,Table Lamp,Decor,6,45.9,275.4
+S-11049,2026-05-30,Downtown,Wall Mirror,Decor,4,89.0,356.0
+S-11050,2026-05-30,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-11051,2026-05-30,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11052,2026-05-30,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11053,2026-05-30,Riverside,Wall Mirror,Decor,3,89.0,267.0
+S-11054,2026-05-30,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11055,2026-05-30,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11056,2026-05-30,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-11057,2026-05-30,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-11058,2026-05-31,Riverside,Coffee Maker,Kitchen,4,74.5,298.0
+S-11059,2026-05-31,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-11060,2026-05-31,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11061,2026-05-31,Airport,Bookshelf,Furniture,-1,179.5,-179.5
+S-11062,2026-05-31,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-11063,2026-05-31,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-11064,2026-05-31,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11065,2026-05-31,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-11066,2026-06-01,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-11067,2026-06-01,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-11068,2026-06-01,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-11069,2026-06-01,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11070,2026-06-01,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11071,2026-06-01,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11072,2026-06-01,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11073,2026-06-01,Lakeside,Wool Rug,Decor,3,149.0,447.0
+S-11074,2026-06-01,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11075,2026-06-01,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11076,2026-06-01,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-11077,2026-06-01,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11078,2026-06-01,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-11079,2026-06-02,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-11080,2026-06-02,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11081,2026-06-02,Airport,Down Pillow,Bedding,2,34.9,69.8
+S-11082,2026-06-02,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11083,2026-06-02,Riverside,Cotton Sheets,Bedding,6,59.9,359.4
+S-11084,2026-06-02,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-11085,2026-06-02,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11086,2026-06-02,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11087,2026-06-03,Riverside,Wool Rug,Decor,1,149.0,149.0
+S-11088,2026-06-03,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-11089,2026-06-03,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11090,2026-06-03,Riverside,Cookware Set,Kitchen,4,129.9,519.6
+S-11091,2026-06-03,Downtown,Down Pillow,Bedding,3,34.9,104.7
+S-11092,2026-06-03,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11093,2026-06-04,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11094,2026-06-04,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-11095,2026-06-04,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11096,2026-06-04,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-11097,2026-06-04,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-11098,2026-06-04,Airport,Wool Rug,Decor,2,149.0,298.0
+S-11099,2026-06-04,Airport,Oak Dining Table,Furniture,1,489.0,489.0
+S-11100,2026-06-04,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-11101,2026-06-05,Downtown,Table Lamp,Decor,3,45.9,137.7
+S-11102,2026-06-05,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11103,2026-06-05,Lakeside,Cotton Sheets,Bedding,3,59.9,179.7
+S-11104,2026-06-05,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11105,2026-06-05,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-11106,2026-06-05,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11107,2026-06-05,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-11108,2026-06-05,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11110,2026-06-06,Downtown,Cookware Set,Kitchen,4,129.9,519.6
+S-11111,2026-06-06,Lakeside,Oak Dining Table,Furniture,1,489.0,489.0
+S-11112,2026-06-06,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11113,2026-06-06,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11114,2026-06-06,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11115,2026-06-06,Riverside,Table Lamp,Decor,2,45.9,91.8
+S-11116,2026-06-06,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11117,2026-06-06,Airport,Bookshelf,Furniture,2,179.5,359.0
+S-11118,2026-06-06,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-11119,2026-06-06,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-11120,2026-06-07,Downtown,Wall Mirror,Decor,1,89.0,89.0
+S-11121,2026-06-07,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-11122,2026-06-07,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-11123,2026-06-07,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11124,2026-06-08,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-11125,2026-06-08,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11126,2026-06-08,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11127,2026-06-08,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-11128,2026-06-08,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-11129,2026-06-08,Airport,Table Lamp,Decor,1,45.9,45.9
+S-11130,2026-06-08,Downtown,Wool Rug,Decor,6,149.0,894.0
+S-11131,2026-06-08,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11132,2026-06-09,Downtown,Cookware Set,Kitchen,3,129.9,389.7
+S-11133,2026-06-09,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11134,2026-06-09,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11135,2026-06-09,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11136,2026-06-09,Riverside,Down Pillow,Bedding,3,34.9,104.7
+S-11137,2026-06-09,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-11138,2026-06-09,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11139,2026-06-09,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11140,2026-06-09,Lakeside,Wool Rug,Decor,6,149.0,894.0
+S-11141,2026-06-09,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11142,2026-06-09,Riverside,Table Lamp,Decor,3,45.9,137.7
+S-11143,2026-06-10,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11144,2026-06-10,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-11145,2026-06-10,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-11146,2026-06-10,Lakeside,Table Lamp,Decor,4,45.9,183.6
+S-11147,2026-06-10,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-11148,2026-06-10,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11149,2026-06-10,Airport,Lounge Chair,Furniture,1,259.0,259.0
+S-11150,2026-06-10,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11151,2026-06-11,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11152,2026-06-11,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-11153,2026-06-11,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-11154,2026-06-11,Downtown,Cotton Sheets,Bedding,3,59.9,179.7
+S-11155,2026-06-11,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-11156,2026-06-11,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11157,2026-06-11,Riverside,Table Lamp,Decor,4,45.9,183.6
+S-11158,2026-06-12,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-11159,2026-06-12,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11160,2026-06-12,Downtown,Wall Mirror,Decor,2,89.0,178.0
+S-11161,2026-06-12,Downtown,Wall Mirror,Decor,3,89.0,267.0
+S-11162,2026-06-12,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11163,2026-06-12,Downtown,Coffee Maker,Kitchen,-1,74.5,-74.5
+S-11164,2026-06-12,Airport,Cookware Set,Kitchen,2,129.9,259.8
+S-11165,2026-06-12,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-11166,2026-06-13,Riverside,Cookware Set,Kitchen,1,129.9,129.9
+S-11167,2026-06-13,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-11168,2026-06-13,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11169,2026-06-13,Downtown,Cotton Sheets,Bedding,6,59.9,359.4
+S-11170,2026-06-13,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11171,2026-06-14,Airport,Cookware Set,Kitchen,1,129.9,129.9
+S-11172,2026-06-14,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11173,2026-06-14,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-11174,2026-06-14,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11175,2026-06-14,Downtown,Down Pillow,Bedding,2,34.9,69.8
+S-11176,2026-06-14,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11177,2026-06-14,Riverside,Coffee Maker,Kitchen,3,74.5,223.5
+S-11178,2026-06-14,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-11179,2026-06-15,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11180,2026-06-15,Lakeside,Cookware Set,Kitchen,2,129.9,259.8
+S-11181,2026-06-15,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-11182,2026-06-15,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11183,2026-06-15,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-11184,2026-06-15,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-11185,2026-06-15,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-11186,2026-06-15,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-11187,2026-06-16,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11188,2026-06-16,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11189,2026-06-16,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-11190,2026-06-16,Lakeside,Wool Rug,Decor,1,149.0,149.0
+S-11191,2026-06-17,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-11192,2026-06-17,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11193,2026-06-17,Downtown,Down Pillow,Bedding,6,34.9,209.4
+S-11194,2026-06-17,Riverside,Coffee Maker,Kitchen,6,74.5,447.0
+S-11195,2026-06-17,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11196,2026-06-17,Airport,Cotton Sheets,Bedding,4,59.9,239.6
+S-11197,2026-06-17,Lakeside,Cookware Set,Kitchen,3,129.9,389.7
+S-11198,2026-06-18,Downtown,Bookshelf,Furniture,-1,179.5,-179.5
+S-11199,2026-06-18,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11200,2026-06-18,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11201,2026-06-18,Airport,Table Lamp,Decor,2,45.9,91.8
+S-11202,2026-06-18,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11203,2026-06-18,Lakeside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11204,2026-06-18,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11205,2026-06-18,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11206,2026-06-18,Riverside,Bookshelf,Furniture,2,179.5,359.0
+S-11207,2026-06-18,Riverside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11208,2026-06-18,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-11209,2026-06-19,Riverside,Wall Mirror,Decor,4,89.0,356.0
+S-11210,2026-06-19,Downtown,Down Pillow,Bedding,1,34.9,34.9
+S-11211,2026-06-19,Lakeside,Down Pillow,Bedding,1,34.9,34.9
+S-11212,2026-06-19,Airport,Table Lamp,Decor,4,45.9,183.6
+S-11213,2026-06-19,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11214,2026-06-19,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-11215,2026-06-19,Lakeside,Table Lamp,Decor,2,45.9,91.8
+S-11216,2026-06-20,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-11217,2026-06-20,Lakeside,Bookshelf,Furniture,1,179.5,179.5
+S-11218,2026-06-20,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-11219,2026-06-20,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11220,2026-06-20,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-11221,2026-06-20,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-11222,2026-06-20,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11223,2026-06-21,Riverside,Oak Dining Table,Furniture,-1,489.0,-489.0
+S-11224,2026-06-21,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-11225,2026-06-21,Downtown,Coffee Maker,Kitchen,3,74.5,223.5
+S-11226,2026-06-21,Riverside,Cookware Set,Kitchen,6,129.9,779.4
+S-11227,2026-06-21,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11228,2026-06-21,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11229,2026-06-22,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11230,2026-06-22,Riverside,Bookshelf,Furniture,-1,179.5,-179.5
+S-11231,2026-06-22,Lakeside,Table Lamp,Decor,3,45.9,137.7
+S-11232,2026-06-22,Riverside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11233,2026-06-22,Lakeside,Bookshelf,Furniture,4,179.5,718.0
+S-11234,2026-06-22,Downtown,Cotton Sheets,Bedding,4,59.9,239.6
+S-11235,2026-06-23,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11236,2026-06-23,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11237,2026-06-23,Airport,Cotton Sheets,Bedding,1,59.9,59.9
+S-11238,2026-06-23,Airport,Cotton Sheets,Bedding,3,59.9,179.7
+S-11239,2026-06-23,Riverside,Cotton Sheets,Bedding,3,59.9,179.7
+S-11240,2026-06-23,Lakeside,Table Lamp,Decor,1,45.9,45.9
+S-11241,2026-06-23,Airport,Coffee Maker,Kitchen,1,74.5,74.5
+S-11242,2026-06-23,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-11243,2026-06-23,Riverside,Cotton Sheets,Bedding,4,59.9,239.6
+S-11244,2026-06-23,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11245,2026-06-23,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11246,2026-06-24,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11247,2026-06-24,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11248,2026-06-24,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-11249,2026-06-24,Downtown,Table Lamp,Decor,6,45.9,275.4
+S-11250,2026-06-24,Riverside,Bookshelf,Furniture,1,179.5,179.5
+S-11251,2026-06-24,Downtown,Cotton Sheets,Bedding,2,59.9,119.8
+S-11252,2026-06-24,Downtown,Coffee Maker,Kitchen,2,74.5,149.0
+S-11253,2026-06-25,Downtown,Wall Mirror,Decor,4,89.0,356.0
+S-11254,2026-06-25,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11255,2026-06-25,Lakeside,Wool Rug,Decor,2,149.0,298.0
+S-11256,2026-06-25,Lakeside,Lounge Chair,Furniture,1,259.0,259.0
+S-11257,2026-06-25,Riverside,Lounge Chair,Furniture,1,259.0,259.0
+S-11258,2026-06-25,Lakeside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11259,2026-06-25,Downtown,Cookware Set,Kitchen,1,129.9,129.9
+S-11260,2026-06-25,Downtown,Wool Rug,Decor,4,149.0,596.0
+S-11261,2026-06-25,Riverside,Table Lamp,Decor,6,45.9,275.4
+S-11262,2026-06-25,Lakeside,Coffee Maker,Kitchen,6,74.5,447.0
+S-11263,2026-06-25,Lakeside,Down Pillow,Bedding,4,34.9,139.6
+S-11264,2026-06-25,Riverside,Bookshelf,Furniture,3,179.5,538.5
+S-11265,2026-06-25,Riverside,Cookware Set,Kitchen,4,129.9,519.6
+S-11266,2026-06-25,Downtown,Table Lamp,Decor,1,45.9,45.9
+S-11267,2026-06-25,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-11268,2026-06-25,Airport,Wall Mirror,Decor,1,89.0,89.0
+S-11269,2026-06-26,Downtown,Cotton Sheets,Bedding,1,59.9,59.9
+S-11270,2026-06-26,Downtown,Wool Rug,Decor,3,149.0,447.0
+S-11271,2026-06-26,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11272,2026-06-26,Lakeside,Down Pillow,Bedding,2,34.9,69.8
+S-11273,2026-06-26,Airport,Bookshelf,Furniture,1,179.5,179.5
+S-11274,2026-06-26,Lakeside,Cotton Sheets,Bedding,2,59.9,119.8
+S-11275,2026-06-26,Riverside,Down Pillow,Bedding,1,34.9,34.9
+S-11276,2026-06-26,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11277,2026-06-27,Downtown,Bookshelf,Furniture,2,179.5,359.0
+S-11278,2026-06-27,Lakeside,Wall Mirror,Decor,2,89.0,178.0
+S-11279,2026-06-27,Downtown,Lounge Chair,Furniture,1,259.0,259.0
+S-11280,2026-06-27,Downtown,Bookshelf,Furniture,1,179.5,179.5
+S-11281,2026-06-27,Riverside,Cotton Sheets,Bedding,1,59.9,59.9
+S-11283,2026-06-27,Airport,Coffee Maker,Kitchen,3,74.5,223.5
+S-11284,2026-06-27,Downtown,Down Pillow,Bedding,6,34.9,209.4
+S-11285,2026-06-27,Lakeside,Coffee Maker,Kitchen,1,74.5,74.5
+S-11286,2026-06-27,Riverside,Wall Mirror,Decor,1,89.0,89.0
+S-11287,2026-06-27,Airport,Wool Rug,Decor,1,149.0,149.0
+S-11288,2026-06-28,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-11289,2026-06-28,Airport,Wool Rug,Decor,-1,149.0,-149.0
+S-11290,2026-06-28,Downtown,Wall Mirror,Decor,4,89.0,356.0
+S-11291,2026-06-28,Riverside,Wall Mirror,Decor,2,89.0,178.0
+S-11292,2026-06-28,Airport,Down Pillow,Bedding,1,34.9,34.9
+S-11293,2026-06-28,Riverside,Bookshelf,Furniture,3,179.5,538.5
+S-11294,2026-06-28,Downtown,Oak Dining Table,Furniture,1,489.0,489.0
+S-11295,2026-06-29,Airport,Wool Rug,Decor,2,149.0,298.0
+S-11296,2026-06-29,Riverside,Cookware Set,Kitchen,3,129.9,389.7
+S-11297,2026-06-29,Downtown,Wool Rug,Decor,1,149.0,149.0
+S-11298,2026-06-29,Riverside,Table Lamp,Decor,1,45.9,45.9
+S-11299,2026-06-29,Downtown,Table Lamp,Decor,2,45.9,91.8
+S-11300,2026-06-29,Downtown,Cookware Set,Kitchen,2,129.9,259.8
+S-11301,2026-06-29,Riverside,Down Pillow,Bedding,2,34.9,69.8
+S-11302,2026-06-30,Lakeside,Bookshelf,Furniture,4,179.5,718.0
+S-11303,2026-06-30,Airport,Cotton Sheets,Bedding,2,59.9,119.8
+S-11304,2026-06-30,Downtown,Coffee Maker,Kitchen,1,74.5,74.5
+S-11305,2026-06-30,Riverside,Coffee Maker,Kitchen,2,74.5,149.0
+S-11306,2026-06-30,Riverside,Bookshelf,Furniture,1,179.5,179.5
